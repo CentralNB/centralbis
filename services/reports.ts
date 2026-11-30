@@ -59,7 +59,7 @@ const REPORTS: Record<string, Report> = {
     grupo: "Qualidade",
     linkVoltar: "https://tibene2022.wixsite.com/novabene/assistencial",
     icone: "Scissors",
-    url: "https://app.powerbi.com/view?r=eyJrIjoiY2Y3NmU2MGYtMmVkZS00ZDhjLTg0MDYtZDQxMDRkMWJmNGI3IiwidCI6IjcyYTc5ZGNjLThiMjYtNGYwNi1hNGNlLWJmOTU4NjhiN2M0MSJ9",
+    url: "https://app.powerbi.com/view?r=eyJrIjoiMzc0OTMwNjUtOGYwNy00NzFiLWJkMTEtYjg5YmM3MzFhZmE3IiwidCI6IjcyYTc5ZGNjLThiMjYtNGYwNi1hNGNlLWJmOTU4NjhiN2M0MSJ9",
   },
 
   benevidaBeneficiarios: {
@@ -68,7 +68,7 @@ const REPORTS: Record<string, Report> = {
     grupo: "Benevida",
     icone: "Users",
     linkVoltar: "https://tibene2022.wixsite.com/novabene/adm",
-    url: "https://app.powerbi.com/view?r=eyJrIjoiMjA4MmFiOGYtYjM4Mi00NGZiLWIxNjItZTY4Mzk4NTI3NDQ5IiwidCI6IjcyYTc5ZGNjLThiMjYtNGYwNi1hNGNlLWJmOTU4NjhiN2M0MSJ9",
+    url: "https://app.powerbi.com/view?r=eyJrIjoiOTk1NjM2NjgtMDRmZS00ZWY3LWEzZTEtOTU4ZDE4MTZkYmI0IiwidCI6IjcyYTc5ZGNjLThiMjYtNGYwNi1hNGNlLWJmOTU4NjhiN2M0MSJ9",
   },
 
   qualidadeEstoque: {
@@ -77,7 +77,7 @@ const REPORTS: Record<string, Report> = {
     grupo: "Qualidade",
     linkVoltar: "https://tibene2022.wixsite.com/novabene/assistencial",
     icone: "Boxes",
-    url: "https://app.powerbi.com/view?r=eyJrIjoiMTZkZGQ4MWItOTFmNy00OGM0LWE5ZmMtODRjZjczNjNmYmNmIiwidCI6IjcyYTc5ZGNjLThiMjYtNGYwNi1hNGNlLWJmOTU4NjhiN2M0MSJ9",
+    url: "https://app.powerbi.com/view?r=eyJrIjoiM2I3MTIzZmMtZDU3Ny00ODBlLTljMjMtNzcxZDdiODJkZWNmIiwidCI6IjcyYTc5ZGNjLThiMjYtNGYwNi1hNGNlLWJmOTU4NjhiN2M0MSJ9",
   },
 
   medclin: {
@@ -86,7 +86,7 @@ const REPORTS: Record<string, Report> = {
     grupo: "Medclin",
     linkVoltar: "https://tibene2022.wixsite.com/novabene/age",
     icone: "Stethoscope",
-    url: "https://app.powerbi.com/view?r=eyJrIjoiYWZkN2ViNWQtMGJkNi00YjY5LWEzNDMtODUyNTg1ZGI5Y2NhIiwidCI6IjcyYTc5ZGNjLThiMjYtNGYwNi1hNGNlLWJmOTU4NjhiN2M0MSJ9",
+    url: "https://app.powerbi.com/view?r=eyJrIjoiYmY0NmI0NzctMGI5My00MmNhLWIzM2YtNTk5NzQxNmViOTgwIiwidCI6IjcyYTc5ZGNjLThiMjYtNGYwNi1hNGNlLWJmOTU4NjhiN2M0MSJ9",
   },
 
   faturamentoConvenio: {
@@ -95,7 +95,7 @@ const REPORTS: Record<string, Report> = {
     grupo: "Financeiro",
     linkVoltar: "https://tibene2022.wixsite.com/novabene/financeiro",
     icone: "Receipt",
-    url: "https://app.powerbi.com/view?r=eyJrIjoiMDVjMzZmNzQtMGMyYi00OTYwLWFjODEtNTdlMDM0MTAzZGNlIiwidCI6IjcyYTc5ZGNjLThiMjYtNGYwNi1hNGNlLWJmOTU4NjhiN2M0MSJ9",
+    url: "https://app.powerbi.com/view?r=eyJrIjoiZDg1MGJlZWEtOGIyNS00OTU2LTk5YTgtNTQzNmE4M2U1Mjc4IiwidCI6IjcyYTc5ZGNjLThiMjYtNGYwNi1hNGNlLWJmOTU4NjhiN2M0MSJ9",
   },
 
   qualidadeExames: {
@@ -104,7 +104,7 @@ const REPORTS: Record<string, Report> = {
     grupo: "Qualidade",
     linkVoltar: "https://tibene2022.wixsite.com/novabene/assistencial",
     icone: "FlaskConical",
-    url: "https://app.powerbi.com/view?r=eyJrIjoiNGRlZTZmY2QtNDQ0NS00YTM2LTg1NTUtNDUwYTE3MDMwMWM0IiwidCI6IjcyYTc5ZGNjLThiMjYtNGYwNi1hNGNlLWJmOTU4NjhiN2M0MSJ9",
+    url: "https://app.powerbi.com/view?r=eyJrIjoiYWQ5MGRiZjAtYzk0NC00NWNkLWI2OWYtZDBkZGRhOGJjNzQ1IiwidCI6IjcyYTc5ZGNjLThiMjYtNGYwNi1hNGNlLWJmOTU4NjhiN2M0MSJ9",
   },
 
   qualidadePA: {
@@ -113,7 +113,7 @@ const REPORTS: Record<string, Report> = {
     grupo: "Qualidade",
     linkVoltar: "https://tibene2022.wixsite.com/novabene/assistencial",
     icone: "HeartPulse",
-    url: "https://app.powerbi.com/view?r=eyJrIjoiZTcwYzc4OWUtNTk1Ni00N2FmLThiODQtYWY1YzMyZGIxNTkyIiwidCI6IjcyYTc5ZGNjLThiMjYtNGYwNi1hNGNlLWJmOTU4NjhiN2M0MSJ9",
+    url: "https://app.powerbi.com/view?r=eyJrIjoiYjI0N2RmYjktYjgzOC00ZmYzLWI0YjktY2VmZGVmNmQ2N2U2IiwidCI6IjcyYTc5ZGNjLThiMjYtNGYwNi1hNGNlLWJmOTU4NjhiN2M0MSJ9",
   },
 
   agendaMedicaDiap: {
@@ -122,7 +122,7 @@ const REPORTS: Record<string, Report> = {
     grupo: "Assistencial",
     linkVoltar: "https://tibene2022.wixsite.com/novabene/age",
     icone: "CalendarDays",
-    url: "https://app.powerbi.com/view?r=eyJrIjoiOWViODZkYWMtYThjMy00NjZhLWI2NDktNzMzMDY0YzA3MThiIiwidCI6IjcyYTc5ZGNjLThiMjYtNGYwNi1hNGNlLWJmOTU4NjhiN2M0MSJ9",
+    url: "https://app.powerbi.com/view?r=eyJrIjoiNjg1NTYyNjktMmU5MS00NmJmLWFjYmQtYjhiOThlZWQ5Y2Q5IiwidCI6IjcyYTc5ZGNjLThiMjYtNGYwNi1hNGNlLWJmOTU4NjhiN2M0MSJ9",
   },
 
   glosas: {
@@ -131,7 +131,7 @@ const REPORTS: Record<string, Report> = {
     grupo: "Financeiro",
     linkVoltar: "https://tibene2022.wixsite.com/novabene/financeiro",
     icone: "FileSearch",
-    url: "https://app.powerbi.com/view?r=eyJrIjoiNjYzZmQxNGItMzBjNy00MGVhLWFiZmYtNjU0YzE2OGEzYzZkIiwidCI6IjcyYTc5ZGNjLThiMjYtNGYwNi1hNGNlLWJmOTU4NjhiN2M0MSJ9",
+    url: "https://app.powerbi.com/view?r=eyJrIjoiMzUxYzkzNDgtY2RhMS00NGQ3LTkxMmItMGM5YjAzMmFiNzE1IiwidCI6IjcyYTc5ZGNjLThiMjYtNGYwNi1hNGNlLWJmOTU4NjhiN2M0MSJ9",
   },
 }
 
